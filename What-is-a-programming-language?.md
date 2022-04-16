@@ -15,7 +15,7 @@ Today, there are hundreds of different programming languages. Here are some of t
 * Python
 * Swift
 
-This follows the popularity of languages used here on **GitHub**:
+Here we can follow the popularity of languages used on **GitHub**:
    
 ![image](https://user-images.githubusercontent.com/74520612/163690009-945d6990-01aa-484a-bbdd-9462fcc6184a.png)
 
