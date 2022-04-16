@@ -3,7 +3,7 @@ When we communicate with each other we need a specific language. Similarly, to c
 
 There are many programming languages. But although many languages share similarities, each has its own syntax. Once a programmer learns the languages rules, syntax, and structure, they write the source code in a text editor or IDE. An integrated development environment is a software application that provides comprehensive facilities to computer programmers for software development. Then, the programmer often compiles the code into machine language that can be understood by the computer.
 
-Today, there are hundreds of different programming languages. Here are some of the most popular:
+Today, there are hundreds of different programming languages. These are some of the most popular:
 * C
 * C#
 * Java
