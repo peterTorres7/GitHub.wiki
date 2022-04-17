@@ -1,4 +1,4 @@
-# ## Low-level languages
+## Low-level languages
 Low-level languages are languages that sit close to the computer's instruction set. An instruction set is the set of instructions that the processor understands.
 There are two types of low-level languages.
 1.	Machine code
