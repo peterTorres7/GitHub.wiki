@@ -12,18 +12,23 @@ Machine code consists of only 0s and 1s which are binary numbers.
 ## Assembly language
 
 Mnemonic	LDA
+
 Action:	Loads a value from a memory address
 
 Mnemonic	STA
+
 Action:	Stores a value in a memory address
 
 Mnemonic	ADD
+
 Action:	Adds the value held in a memory address to the value held in the accumulator
 
 Mnemonic	SUB
+
 Action:	Subtracts from the accumulator the value held in a memory address
 
 Mnemonic	MOV
+
 Action:	Moves the contents of one memory address to another
 
 In assembly language, programmers write programs as a series of mnemonics. Mnemonics are much easier to understand and debug than machine code, giving programmers a simpler way of directly controlling a computer.
